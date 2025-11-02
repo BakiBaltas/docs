@@ -5,6 +5,9 @@ import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
 import ProductListPage from './pages/ProductListPage';
 import ProductDetailPage from './pages/ProductDetailPage';
+import CustomerListPage from './pages/CustomerListPage';
+import OfferListPage from './pages/OfferListPage';
+import NewOfferPage from './pages/NewOfferPage';
 import './App.css';
 
 function App() {
@@ -17,6 +20,9 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/products" element={<ProductListPage />} />
             <Route path="/products/:slug" element={<ProductDetailPage />} />
+            <Route path="/customers" element={<CustomerListPage />} />
+            <Route path="/offers" element={<OfferListPage />} />
+            <Route path="/offers/new" element={<NewOfferPage />} />
           </Routes>
         </main>
         <Footer />

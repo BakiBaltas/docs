@@ -13,6 +13,8 @@ const Header = () => {
                     <ul>
                         <li><Link to="/">Ana Sayfa</Link></li>
                         <li><Link to="/products">Ürünler</Link></li>
+                        <li><Link to="/customers">Müşteriler</Link></li>
+                        <li><Link to="/offers">Teklifler</Link></li>
                     </ul>
                 </nav>
             </div>
